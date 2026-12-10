@@ -1,0 +1,16 @@
+name: fire-monitoring
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - python-dotenv
+  - requests
+  - pandas
+  - numpy
+  - geopandas
+  - pyarrow
+  - matplotlib
+  - jupyterlab
+  - ipykernel
